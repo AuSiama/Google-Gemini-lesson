@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Gemini Hman Dan - Infographic</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0b0f19; /* Very dark blue/slate */
+            color: #e2e8f0; /* Slate 200 */
+            overflow-x: hidden;
+        }
+
+        .code-font {
+            font-family: 'Fira Code', monospace;
+        }
+
+        /* Scroll Animation CSS */
+        .reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease-out;
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0b0f19;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #3b82f6; /* Blue to match Gemini theme */
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #2563eb;
+        }
+        
+        /* Sparkle gradient text for Gemini */
+        .gemini-text {
+            background: linear-gradient(90deg, #4285F4, #9b72cb, #d96570, #4285F4);
+            background-size: 300% 100%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 5s infinite linear;
+        }
+
+        @keyframes shimmer {
+            0% { background-position: 0% 50%; }
+            100% { background-position: 100% 50%; }
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- Header Section -->
+    <header class="relative py-20 px-4 text-center overflow-hidden">
+        <!-- Background decorative elements (Google colors vibe) -->
+        <div class="absolute top-[-50%] left-[-10%] w-[40%] h-[200%] bg-blue-600/10 blur-[100px] rounded-full rotate-12"></div>
+        <div class="absolute top-[-50%] right-[-10%] w-[40%] h-[200%] bg-purple-600/10 blur-[100px] rounded-full -rotate-12"></div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto reveal active">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6 gemini-text drop-shadow-lg">
+                Google Gemini Guide
+            </h1>
+            <p class="text-xl text-slate-400 mb-4 font-light">
+                AI Khawvela I Thian Tha Ber leh Hman Tangkai Dan Tur
+            </p>
+            <p class="text-slate-300 max-w-2xl mx-auto">
+                Gemini hi Google-in Artificial Intelligence (AI) a siam chhuah zinga a tha ber a ni a. Text, thlalak, aw, leh code thlengin a hrethiam. He infographic-ah hian a hnathawh dan leh i hman tangkai theih dan kimchang kan tarlang e.
+            </p>
+        </div>
+    </header>
+
+    <!-- Timeline Section -->
+    <main class="relative max-w-6xl mx-auto px-4 py-10">
+        <!-- Central Line -->
+        <div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-slate-800 transform md:-translate-x-1/2 rounded-full"></div>
+
+        <!-- Step 1: What is Gemini -->
+        <div class="relative flex flex-col md:flex-row justify-between items-center mb-24 reveal w-full">
+            <div class="w-full md:w-[45%] pl-20 md:pl-0 md:pr-12 text-left md:text-right order-2 md:order-1 mt-6 md:mt-0">
+                <div class="bg-slate-800/50 backdrop-blur-sm border border-blue-500/30 p-6 rounded-2xl shadow-[0_0_20px_rgba(59,130,246,0.15)] hover:shadow-[0_0_30px_rgba(59,130,246,0.3)] transition-all duration-300 group">
+                    <h2 class="text-2xl font-bold text-blue-400 mb-3 group-hover:text-blue-300">1. Gemini Chu Engnge? (Multimodal AI)</h2>
+                    <p class="text-slate-400 mb-4 text-sm md:text-base">AI dangte angin thu (text) chauh a hrethiam lo. "Multimodal" a nih avangin thil chi hrang hrang a vawikhat ah a hrethiam a ni.</p>
+                    <ul class="text-slate-300 text-sm mb-4 space-y-2 inline-block text-left">
+                        <li>📝 <span class="text-blue-400 font-bold">Text:</span> Thu ziah, chhiar, leh lehlin (translate).</li>
+                        <li>🖼️ <span class="text-blue-400 font-bold">Vision:</span> Thlalak leh video en a, a chhunga mi hriatthiam.</li>
+                        <li>💻 <span class="text-blue-400 font-bold">Code:</span> Programming language chi hrang hranga code ziah.</li>
+                        <li>🎵 <span class="text-blue-400 font-bold">Audio:</span> Aw (voice) ngaihthlak leh hriatthiam.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="absolute left-8 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center w-10 h-10 rounded-full bg-blue-500 text-white font-bold border-4 border-slate-900 z-10 order-1 md:order-2" style="box-shadow: 0 0 15px rgba(59,130,246,0.5);">
+                1
+            </div>
+            <div class="w-full md:w-[45%] order-3 hidden md:block"></div>
+        </div>
+
+        <!-- Step 2: Gemini Models -->
+        <div class="relative flex flex-col md:flex-row justify-between items-center mb-24 reveal w-full">
+            <div class="w-full md:w-[45%] order-3 hidden md:block"></div>
+            
+            <div class="absolute left-8 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center w-10 h-10 rounded-full bg-indigo-500 text-white font-bold border-4 border-slate-900 z-10 order-1 md:order-2" style="box-shadow: 0 0 15px rgba(99,102,241,0.5);">
+                2
+            </div>
+
+            <div class="w-full md:w-[45%] pl-20 md:pl-12 text-left order-2 md:order-3 mt-6 md:mt-0">
+                <div class="bg-slate-800/50 backdrop-blur-sm border border-indigo-500/30 p-6 rounded-2xl shadow-[0_0_20px_rgba(99,102,241,0.15)] hover:shadow-[0_0_30px_rgba(99,102,241,0.3)] transition-all duration-300 group">
+                    <h2 class="text-2xl font-bold text-indigo-400 mb-3 group-hover:text-indigo-300">2. Model Hrang Hrangte (The Tiers)</h2>
+                    <p class="text-slate-400 mb-4 text-sm md:text-base">Gemini hian thiam zawng leh hnathawh theih len zawng a zirin version (model) hrang hrang a nei:</p>
+                    <div class="space-y-3">
+                        <div class="bg-slate-900 rounded-lg p-3 border-l-4 border-indigo-400">
+                            <span class="text-indigo-300 font-bold">Gemini Nano:</span> Phone leh khawl tea hmang tura siam. Internet awm lo pawhin thil tlem a ti thei.
+                        </div>
+                        <div class="bg-slate-900 rounded-lg p-3 border-l-4 border-indigo-500">
+                            <span class="text-indigo-300 font-bold">Gemini Flash:</span> A chak (fast) ber. Hna lian tham lutuk lo, rang taka chhan ngai ah a tha ber.
+                        </div>
+                        <div class="bg-slate-900 rounded-lg p-3 border-l-4 border-purple-400">
+                            <span class="text-purple-300 font-bold">Gemini Pro:</span> Nitianga kan hman tlangpui leh tha em em a ni. Code ziah, article ziah leh thil analyze nan.
+                        </div>
+                        <div class="bg-slate-900 rounded-lg p-3 border-l-4 border-purple-500">
+                            <span class="text-purple-300 font-bold">Gemini Ultra:</span> A tha ber leh lian ber. Buaina khirh tak tak, math leh coding lian tham atan.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 3: Prompt Engineering -->
+        <div class="relative flex flex-col md:flex-row justify-between items-center mb-24 reveal w-full">
+            <div class="w-full md:w-[45%] pl-20 md:pl-0 md:pr-12 text-left md:text-right order-2 md:order-1 mt-6 md:mt-0">
+                <div class="bg-slate-800/50 backdrop-blur-sm border border-fuchsia-500/30 p-6 rounded-2xl shadow-[0_0_20px_rgba(217,70,239,0.15)] hover:shadow-[0_0_30px_rgba(217,70,239,0.3)] transition-all duration-300 group">
+                    <h2 class="text-2xl font-bold text-fuchsia-400 mb-3 group-hover:text-fuchsia-300">3. Zawh Thiam A Ngai (Prompt Engineering)</h2>
+                    <p class="text-slate-400 mb-4 text-sm md:text-base">AI chu i thil zawh (prompt) a chian poh leh a chhanna a tha ting a ni. Formula tha tak chu hei hi a ni:</p>
+                    <div class="bg-slate-900 rounded-lg p-3 text-left overflow-hidden mb-3">
+                        <span class="text-fuchsia-300 text-sm font-semibold block mb-1">Prompt Tha Siam Dan Formula:</span>
+                        <code class="code-font text-xs md:text-sm text-slate-300">
+                            <span class="text-pink-400">[Role/Nihna]</span> + <span class="text-blue-400">[Task/Tih Tur]</span> + <span class="text-green-400">[Context/Chanchin]</span> + <span class="text-yellow-400">[Format/Landan tur]</span>
+                        </code>
+                    </div>
+                    <div class="bg-slate-900 rounded-lg p-3 text-left overflow-hidden">
+                        <span class="text-xs text-slate-500 uppercase font-bold tracking-wider">Entirna (Example Prompt)</span>
+                        <code class="code-font text-sm text-fuchsia-200 block mt-1">
+                            "Nang chu <span class="text-pink-400">Web Developer expert i ni a</span>. <span class="text-blue-400">HTML zir dan tur min hrilh rawh</span>. <span class="text-green-400">Computer ka la khawih ngai lova, a basic atangin</span>. <span class="text-yellow-400">Step by step in, bullet points hmangin min chhang ang che.</span>"
+                        </code>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="absolute left-8 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center w-10 h-10 rounded-full bg-fuchsia-500 text-white font-bold border-4 border-slate-900 z-10 order-1 md:order-2" style="box-shadow: 0 0 15px rgba(217,70,239,0.5);">
+                3
+            </div>
+            <div class="w-full md:w-[45%] order-3 hidden md:block"></div>
+        </div>
+
+        <!-- Step 4: Coding with Gemini -->
+        <div class="relative flex flex-col md:flex-row justify-between items-center mb-24 reveal w-full">
+            <div class="w-full md:w-[45%] order-3 hidden md:block"></div>
+            
+            <div class="absolute left-8 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center w-10 h-10 rounded-full bg-teal-500 text-white font-bold border-4 border-slate-900 z-10 order-1 md:order-2" style="box-shadow: 0 0 15px rgba(20,184,166,0.5);">
+                4
+            </div>
+
+            <div class="w-full md:w-[45%] pl-20 md:pl-12 text-left order-2 md:order-3 mt-6 md:mt-0">
+                <div class="bg-slate-800/50 backdrop-blur-sm border border-teal-500/30 p-6 rounded-2xl shadow-[0_0_20px_rgba(20,184,166,0.15)] hover:shadow-[0_0_30px_rgba(20,184,166,0.3)] transition-all duration-300 group">
+                    <h2 class="text-2xl font-bold text-teal-400 mb-3 group-hover:text-teal-300">4. Code Ziah leh En Dik (Coding Partner)</h2>
+                    <p class="text-slate-400 mb-4 text-sm md:text-base">Programmer-te tan chuan Gemini hi thian tha tak a ni. HTML, CSS, leh JS te i ziahtir theih bakah, i code diklo laite a hmu chhuak thei.</p>
+                    <ul class="text-slate-300 text-sm mb-4 space-y-2">
+                        <li>✓ Code thar a tira tanga ziah tir.</li>
+                        <li>✓ Code hriatthiam loh te "Min han hrilhfiah teh" ti a zawh.</li>
+                        <li>✓ Error lo awm te copy a, a chhan leh a siamthat dan zawh (Debugging).</li>
+                    </ul>
+                    <div class="bg-slate-900 rounded-lg p-3 text-left overflow-hidden border border-teal-500/20">
+                        <code class="code-font text-sm text-teal-200 block">
+                            <span class="text-slate-500">// User zawhna:</span><br>
+                            "He JS code hi a dik theilo, min han siamthat sak teh..."<br><br>
+                            <span class="text-slate-500">// Gemini chhanna:</span><br>
+                            <span class="text-pink-400">const</span> button = document.<span class="text-blue-400">getElementById</span>(<span class="text-green-300">'btn'</span>);<br>
+                            <span class="text-slate-400">/* I ID hming hman leh HTML ami a inmil lova, hei hi a dik zawk e */</span>
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 5: Everyday Tasks & Writing -->
+        <div class="relative flex flex-col md:flex-row justify-between items-center mb-24 reveal w-full">
+            <div class="w-full md:w-[45%] pl-20 md:pl-0 md:pr-12 text-left md:text-right order-2 md:order-1 mt-6 md:mt-0">
+                <div class="bg-slate-800/50 backdrop-blur-sm border border-amber-500/30 p-6 rounded-2xl shadow-[0_0_20px_rgba(245,158,11,0.15)] hover:shadow-[0_0_30px_rgba(245,158,11,0.3)] transition-all duration-300 group">
+                    <h2 class="text-2xl font-bold text-amber-400 mb-3 group-hover:text-amber-300">5. Nitin Hnuaia Hman Tangkai Dan</h2>
+                    <p class="text-slate-400 mb-4 text-sm md:text-base">Coding chauh ni lo, i eizawnna leh lehkha zirnaah hetiang hian i hmang thei:</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left">
+                        <div class="bg-slate-900 p-3 rounded-lg">
+                            <span class="text-amber-300 font-bold block mb-1">✍️ Thuziak (Writing)</span>
+                            <span class="text-slate-400 text-xs">Email tha tak ziah tir te, article emaw essay ziahnaa idea lak nan.</span>
+                        </div>
+                        <div class="bg-slate-900 p-3 rounded-lg">
+                            <span class="text-amber-300 font-bold block mb-1">✂️ Khaikhawm (Summarize)</span>
+                            <span class="text-slate-400 text-xs">PDF thuziak sei pui pui pe la, a tlangpui leh a pawimawh lai point in la chhuak rawh ti rawh.</span>
+                        </div>
+                        <div class="bg-slate-900 p-3 rounded-lg">
+                            <span class="text-amber-300 font-bold block mb-1">💡 Idea Thar (Brainstorming)</span>
+                            <span class="text-slate-400 text-xs">Project thar tur idea, YouTube video siam tur title mawi ngaihtuah tir.</span>
+                        </div>
+                        <div class="bg-slate-900 p-3 rounded-lg">
+                            <span class="text-amber-300 font-bold block mb-1">🌍 Tawng Letling (Translate)</span>
+                            <span class="text-slate-400 text-xs">Mizo tawng pawh a hrethiam a, English atanga letling tur leh grammar check nan a tha.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="absolute left-8 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center w-10 h-10 rounded-full bg-amber-500 text-slate-900 font-bold border-4 border-slate-900 z-10 order-1 md:order-2" style="box-shadow: 0 0 15px rgba(245,158,11,0.5);">
+                5
+            </div>
+            <div class="w-full md:w-[45%] order-3 hidden md:block"></div>
+        </div>
+
+        <!-- Step 6: Vision & Image Analysis -->
+        <div class="relative flex flex-col md:flex-row justify-between items-center mb-24 reveal w-full">
+            <div class="w-full md:w-[45%] order-3 hidden md:block"></div>
+            
+            <div class="absolute left-8 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center w-10 h-10 rounded-full bg-rose-500 text-white font-bold border-4 border-slate-900 z-10 order-1 md:order-2" style="box-shadow: 0 0 15px rgba(244,63,94,0.5);">
+                6
+            </div>
+
+            <div class="w-full md:w-[45%] pl-20 md:pl-12 text-left order-2 md:order-3 mt-6 md:mt-0">
+                <div class="bg-slate-800/50 backdrop-blur-sm border border-rose-500/30 p-6 rounded-2xl shadow-[0_0_20px_rgba(244,63,94,0.15)] hover:shadow-[0_0_30px_rgba(244,63,94,0.3)] transition-all duration-300 group">
+                    <h2 class="text-2xl font-bold text-rose-400 mb-3 group-hover:text-rose-300">6. Thlalak Leh Data Enna (Vision)</h2>
+                    <p class="text-slate-400 mb-4 text-sm md:text-base">Thlalak (Image) i upload thei a, a chhung ami zawhna i zawt thei.</p>
+                    <ul class="text-slate-300 text-sm mb-4 space-y-2">
+                        <li><span class="text-rose-400 font-bold">Lehkha man (Receipt) chhiar:</span> "He dawr lehkha thlalakah hian engzat nge ka hman ral chhiar chhuak rawh."</li>
+                        <li><span class="text-rose-400 font-bold">Chart / Graph hrilhfiah:</span> Graph thlalak pe la, "He graph hian eng nge a sawi tum tlangpui min hrilh rawh."</li>
+                        <li><span class="text-rose-400 font-bold">UI to Code:</span> Website design thlalak upload la, "He design hi HTML leh Tailwind CSS hmangin min code sak rawh" tiin a theih bawk!</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 7: Gemini API (Advanced) -->
+        <div class="relative flex flex-col md:flex-row justify-between items-center mb-10 reveal w-full">
+            <div class="w-full md:w-[45%] pl-20 md:pl-0 md:pr-12 text-left md:text-right order-2 md:order-1 mt-6 md:mt-0">
+                <div class="bg-slate-800/50 backdrop-blur-sm border border-cyan-400/30 p-6 rounded-2xl shadow-[0_0_20px_rgba(34,211,238,0.15)] hover:shadow-[0_0_30px_rgba(34,211,238,0.3)] transition-all duration-300 group">
+                    <h2 class="text-2xl font-bold text-cyan-400 mb-3 group-hover:text-cyan-300">7. Mahni App-a Hmanluh (Gemini API)</h2>
+                    <p class="text-slate-400 mb-4 text-sm md:text-base">HTML/JS i thiam hunah chuan, nangma siam app emaw website chhungah Gemini thluak hi API hmangin i zawm lut thei dawn a ni.</p>
+                    <div class="bg-slate-900 rounded-lg p-3 text-left overflow-hidden">
+                        <code class="code-font text-xs md:text-sm text-cyan-200">
+                            <span class="text-slate-500">// API hmanga Gemini zawh dan</span><br>
+                            <span class="text-pink-400">const</span> model = genAI.<span class="text-blue-400">getGenerativeModel</span>({ model: <span class="text-green-300">"gemini-2.5-flash"</span> });<br><br>
+                            <span class="text-pink-400">const</span> prompt = <span class="text-green-300">"Mizo tawngin fiamthu min hrilh rawh"</span>;<br>
+                            <span class="text-pink-400">const</span> result = <span class="text-pink-400">await</span> model.<span class="text-blue-400">generateContent</span>(prompt);<br>
+                            console.log(result.response.<span class="text-blue-400">text</span>());
+                        </code>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="absolute left-8 md:left-1/2 transform -translate-x-1/2 flex items-center justify-center w-10 h-10 rounded-full bg-cyan-400 text-slate-900 font-bold border-4 border-slate-900 z-10 order-1 md:order-2" style="box-shadow: 0 0 15px rgba(34,211,238,0.5);">
+                7
+            </div>
+            <div class="w-full md:w-[45%] order-3 hidden md:block"></div>
+        </div>
+
+    </main>
+
+    <!-- Footer / Conclusion -->
+    <footer class="py-12 px-4 text-center mt-10 border-t border-slate-800 reveal">
+        <div class="max-w-3xl mx-auto bg-gradient-to-r from-blue-900/30 to-purple-900/30 p-8 rounded-2xl border border-blue-500/20 backdrop-blur-sm">
+            <h3 class="text-3xl font-bold text-white mb-4 gemini-text">Nitin Hmang Thin Rawh</h3>
+            <p class="text-slate-300 mb-6 text-lg">
+                Google Gemini chu thil zirtu (Tutor), code endiktu, leh i hna tichaktu a ni thei a. A thiam dan zawn chhuah nan i zawt thin anga, a tihdik loh lai leh code a pek che reng reng kha en nawn (verify) thin bawk ang che.
+            </p>
+        </div>
+        <p class="text-slate-500 text-sm mt-8">Google Gemini Guide - Design & Code by AI</p>
+    </footer>
+
+    <!-- JavaScript for Scroll Animation -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const revealElements = document.querySelectorAll('.reveal');
+            
+            const revealOnScroll = () => {
+                const windowHeight = window.innerHeight;
+                const elementVisible = 120; 
+                
+                revealElements.forEach((element) => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    
+                    if (elementTop < windowHeight - elementVisible) {
+                        element.classList.add('active');
+                    }
+                });
+            };
+
+            revealOnScroll();
+            window.addEventListener('scroll', revealOnScroll);
+        });
+    </script>
+</body>
+</html>
